@@ -1,0 +1,15 @@
+
+.productImages{
+    width:45vh;
+    height: 80vh;
+    background-color:#E6CFA9;
+    justify-content: center;
+    align-items: center;
+}
+.productInfo{
+    width: 50vh;
+    height: 80vh;
+    background-color: #C1856D;
+    justify-content: center;
+    align-items: center;
+}

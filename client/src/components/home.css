@@ -1,0 +1,13 @@
+.image-container {
+  position: static;
+  width: 1350px; 
+  height: 500px; 
+}
+
+.top-left-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 300px; 
+  height: auto;
+}
